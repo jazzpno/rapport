@@ -60,6 +60,30 @@ build_windows_exe_force.cmd "C:\Users\Administrator\AppData\Local\Programs\Pytho
 - `dist\GCAF_TravelExpense_Offline.exe`
 - 폴더명에 공백(예: `gcaf codex`)이 있어도 최신 빌드 스크립트는 절대경로로 처리하므로 그대로 사용 가능합니다.
 
+## 커밋 + PR 워크플로우 (Windows)
+
+브랜치 생성(기본: `codex/work-YYYYMMDD-HHMM`):
+
+```bat
+create_pr_branch.cmd
+```
+
+원하는 브랜치명으로 생성:
+
+```bat
+create_pr_branch.cmd codex/your-topic
+```
+
+수정 후:
+
+```bat
+git add -A
+git commit -m "작업 내용"
+push_and_open_pr.cmd
+```
+
+- `push_and_open_pr.cmd`는 현재 브랜치를 `origin`으로 push하고 PR 생성 페이지를 브라우저로 엽니다.
+
 ### 자주 발생하는 오류
 
 - `내부 또는 외부 명령...`:
