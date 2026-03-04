@@ -1,0 +1,12 @@
+2026-03-04 11:17:13 Serving offline app on http://127.0.0.1:4174
+2026-03-04 11:17:13 Base dir: /Users/rapport/Desktop/gcaf codex
+2026-03-04 11:17:13 Assets: index.html=True, styles.css=True, app.js=True
+2026-03-04 11:17:19 127.0.0.1 "GET / HTTP/1.1" 200 -
+2026-03-04 14:26:33 Serving offline app on http://127.0.0.1:4174
+2026-03-04 14:26:33 Base dir: /Users/rapport/Desktop/gcaf codex
+2026-03-04 14:26:33 Assets: index.html=True, styles.css=True, app.js=True
+2026-03-04 14:26:45 127.0.0.1 "GET / HTTP/1.1" 200 -
+2026-03-04 14:29:34 Serving offline app on http://127.0.0.1:4174
+2026-03-04 14:29:34 Base dir: /Users/rapport/Desktop/gcaf codex
+2026-03-04 14:29:34 Assets: index.html=True, styles.css=True, app.js=True
+2026-03-04 14:29:41 127.0.0.1 "GET / HTTP/1.1" 200 -

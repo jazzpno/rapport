@@ -1,0 +1,403 @@
+{
+  "meta": {
+    "source": "TAGO 시/군/광역 단위 요금표(자동 수집)",
+    "updatedAt": "2026-03-04 11:58:27",
+    "queryDateRange": "20260101-20261231",
+    "note": "2026년 전체 조회 집계값(일반등급 우선 최빈 운임). 앱에서 규정 운임표와 자동 합산하며 동일 구간은 TAGO 우선. 진주권(개양/계양/혁신도시/예하 포함)은 진주 출발권역으로 통합 집계.",
+    "origins": {
+      "합천": [
+        "NAI5023301"
+      ],
+      "창원": [
+        "NAI5139301"
+      ],
+      "마산": [
+        "NAI5135601"
+      ],
+      "김해": [
+        "NAI5093801"
+      ],
+      "진주": [
+        "NAI5275901",
+        "NAI5275902",
+        "NAI5275903",
+        "NAI5275907",
+        "NAI5275908",
+        "NAI5275910",
+        "NAI5282202",
+        "NAI5283101",
+        "NAI5284701",
+        "NAI5293135",
+        "NAI5293155"
+      ]
+    },
+    "rawItemCountByOrigin": {
+      "합천": 2560,
+      "창원": 27786,
+      "마산": 30295,
+      "김해": 11610,
+      "진주": 0
+    },
+    "normalizedItemCountByOrigin": {
+      "합천": 1280,
+      "창원": 15028,
+      "마산": 18989,
+      "김해": 8901,
+      "진주": 0
+    },
+    "dateCount": 365,
+    "routeCount": 50
+  },
+  "routes": [
+    {
+      "from": "강릉",
+      "to": "마산",
+      "oneWayFare": 48500,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=마산 arr=강릉시외터미널 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "거제",
+      "to": "김해",
+      "oneWayFare": 11300,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=김해 arr=거제(고현) date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "거제",
+      "to": "창원",
+      "oneWayFare": 15200,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=거제(고현) date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "거창",
+      "to": "창원",
+      "oneWayFare": 13600,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=거창 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "광양",
+      "to": "마산",
+      "oneWayFare": 12000,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=마산 arr=광양 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "구미",
+      "to": "김해",
+      "oneWayFare": 15700,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=김해 arr=구미 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "군산",
+      "to": "마산",
+      "oneWayFare": 23900,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=마산 arr=군산 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "김해",
+      "to": "대구",
+      "oneWayFare": 16900,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=김해 arr=대구서부 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "김해",
+      "to": "마산",
+      "oneWayFare": 3400,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=마산 arr=김해/고속 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "김해",
+      "to": "밀양",
+      "oneWayFare": 7300,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=김해 arr=밀양 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "김해",
+      "to": "부산",
+      "oneWayFare": 4100,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=김해 arr=부산해운대 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "김해",
+      "to": "성남",
+      "oneWayFare": 38900,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=김해 arr=성남 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "김해",
+      "to": "양산",
+      "oneWayFare": 2400,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=김해 arr=양산 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "김해",
+      "to": "울산",
+      "oneWayFare": 7300,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=김해 arr=울산 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "김해",
+      "to": "진주",
+      "oneWayFare": 8200,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=김해 arr=진주 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "김해",
+      "to": "통영",
+      "oneWayFare": 13100,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=김해 arr=통영 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "김해",
+      "to": "포항",
+      "oneWayFare": 15300,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=김해 arr=포항 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "남해",
+      "to": "창원",
+      "oneWayFare": 12200,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=남해 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "대구",
+      "to": "창원",
+      "oneWayFare": 11900,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=대구서부 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "대전",
+      "to": "창원",
+      "oneWayFare": 23100,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=대전복합 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "마산",
+      "to": "밀양",
+      "oneWayFare": 7300,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=마산 arr=밀양 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "마산",
+      "to": "부산",
+      "oneWayFare": 4300,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=마산 arr=부산동부 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "마산",
+      "to": "양산",
+      "oneWayFare": 5800,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=마산 arr=양산 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "마산",
+      "to": "울산",
+      "oneWayFare": 9200,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=마산 arr=울산 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "마산",
+      "to": "의령",
+      "oneWayFare": 5600,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=마산 arr=의령 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "마산",
+      "to": "전주",
+      "oneWayFare": 17300,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=마산 arr=전주시외터미널 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "마산",
+      "to": "진주",
+      "oneWayFare": 5800,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=마산 arr=진주 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "마산",
+      "to": "창녕",
+      "oneWayFare": 4900,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=마산 arr=창녕 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "마산",
+      "to": "창원",
+      "oneWayFare": 1700,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=마산 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "마산",
+      "to": "포항",
+      "oneWayFare": 18400,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=마산 arr=포항 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "마산",
+      "to": "함안",
+      "oneWayFare": 2600,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=마산 arr=함안가야 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "마산",
+      "to": "합천",
+      "oneWayFare": 10300,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=합천 arr=마산 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "부산",
+      "to": "창원",
+      "oneWayFare": 4700,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=부산해운대 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "부산",
+      "to": "합천",
+      "oneWayFare": 18300,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=합천 arr=부산서부(사상) date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "부천",
+      "to": "창원",
+      "oneWayFare": 41100,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=부천 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "사천",
+      "to": "합천",
+      "oneWayFare": 12200,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=합천 arr=사천 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "서울",
+      "to": "합천",
+      "oneWayFare": 46500,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=합천 arr=서울남부 date=20260101 grade=프리미엄",
+      "source": "TAGO"
+    },
+    {
+      "from": "안동",
+      "to": "창원",
+      "oneWayFare": 20500,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=안동 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "안산",
+      "to": "창원",
+      "oneWayFare": 31000,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=안산터미널 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "여수",
+      "to": "창원",
+      "oneWayFare": 17900,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=여수 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "울산",
+      "to": "창원",
+      "oneWayFare": 10100,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=울산 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "원주",
+      "to": "창원",
+      "oneWayFare": 31700,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=원주 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "진주",
+      "to": "창원",
+      "oneWayFare": 6500,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=진주 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "진주",
+      "to": "합천",
+      "oneWayFare": 8600,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=합천 arr=진주 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "창원",
+      "to": "청주",
+      "oneWayFare": 21400,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=청주 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "창원",
+      "to": "충주",
+      "oneWayFare": 27600,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=충주 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "창원",
+      "to": "통영",
+      "oneWayFare": 11000,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=통영 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "창원",
+      "to": "포항",
+      "oneWayFare": 19400,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=포항 date=20260101 grade=우등",
+      "source": "TAGO"
+    },
+    {
+      "from": "창원",
+      "to": "함안",
+      "oneWayFare": 1600,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=함안가야 date=20260101 grade=일반",
+      "source": "TAGO"
+    },
+    {
+      "from": "창원",
+      "to": "합천",
+      "oneWayFare": 11400,
+      "basis": "TAGO getStrtpntAlocFndSuberbsBusInfo dep=창원 arr=합천 date=20260101 grade=일반",
+      "source": "TAGO"
+    }
+  ]
+}
